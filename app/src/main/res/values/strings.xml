@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">S AI Assistant</string>
+    <string name="setup_title">Download AI Model</string>
+    <string name="setup_subtitle">S AI Assistant — 100% Offline AI</string>
+    <string name="model_display_name">Qwen2.5-0.5B-Instruct (GGUF · Q3_K_M)</string>
+    <string name="model_approx_size">~355 MB (339 MiB)</string>
+    <string name="ai_ready_label">AI Ready (ऑफलाइन तैयार)</string>
+    <string name="ai_loading_label">मॉडल लोड हो रहा है…</string>
+    <string name="ai_not_loaded_label">मॉडल लोड नहीं है</string>
+    <string name="new_chat">नई चैट</string>
+    <string name="chat_history">चैट इतिहास</string>
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="input_placeholder">हिंदी, उर्दू या अंग्रेज़ी में पूछें…</string>
+    <string name="send_cd">संदेश भेजें</string>
+    <string name="stop_cd">जनरेशन रोकें</string>
+    <string name="mic_cd">वॉइस इनपुट</string>
+    <string name="image_ocr_cd">इमेज या स्क्रीनशॉट से टेक्स्ट पढ़ें</string>
+    <string name="copy_cd">उत्तर कॉपी करें</string>
+    <string name="retry_cd">दोबारा प्रयास करें</string>
+    <string name="speak_cd">हिंदी में सुनें</string>
+    <string name="stop_speak_cd">बोलना बंद करें</string>
+    <string name="clear_chat">चैट साफ़ करें</string>
+    <string name="delete_chat">चैट हटाएं</string>
+    <string name="mobile_data_warning_title">मोबाइल डेटा उपयोग की अनुमति</string>
+    <string name="mobile_data_warning_body">आप अभी मोबाइल डेटा पर हैं। इस ऑफलाइन AI मॉडल का आकार लगभग 355 MB है। क्या आप मोबाइल डेटा से डाउनलोड करना चाहते हैं?</string>
+    <string name="allow_download">डाउनलोड करें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="auto_speak_on_cd">ऑटो हिंदी आवाज़ चालू (बंद करने के लिए टैप करें)</string>
+    <string name="auto_speak_off_cd">ऑटो हिंदी आवाज़ बंद (चालू करने के लिए टैप करें)</string>
+    <string name="voice_style_label">आवाज़ की शैली (Voice Style):</string>
+    <string name="voice_available_list_label">इंस्टॉल की गई हिंदी आवाज़ें:</string>
+    <string name="voice_speed_label">बोलने की गति (Speed)</string>
+    <string name="voice_pitch_label">आवाज़ का स्तर (Pitch)</string>
+    <string name="test_voice_button">आवाज़ सुनकर देखें (Test Voice)</string>
+    <string name="stop_test_voice_button">आवाज़ रोकें</string>
+    <string name="open_tts_settings_button">Android TTS सेटिंग्स खोलें</string>
+</resources>

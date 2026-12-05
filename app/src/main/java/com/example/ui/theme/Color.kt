@@ -1,0 +1,47 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light Theme — Clean ChatGPT-inspired crisp white & deep slate
+val LightBackground = Color(0xFFFFFFFF)
+val LightSurface = Color(0xFFF8FAFC)
+val LightSurfaceVariant = Color(0xFFF1F5F9)
+val LightPrimary = Color(0xFF1D4ED8)
+val LightOnPrimary = Color(0xFFFFFFFF)
+val LightPrimaryContainer = Color(0xFFDBEAFE)
+val LightOnPrimaryContainer = Color(0xFF0F295C)
+val LightSecondary = Color(0xFF0F766E)
+val LightOnSecondary = Color(0xFFFFFFFF)
+val LightSecondaryContainer = Color(0xFFCCFBF1)
+val LightOnSecondaryContainer = Color(0xFF083A36)
+val LightTextPrimary = Color(0xFF0F172A)
+val LightTextSecondary = Color(0xFF475569)
+val LightOutline = Color(0xFFE2E8F0)
+val LightUserBubble = Color(0xFF1D4ED8)
+val LightOnUserBubble = Color(0xFFFFFFFF)
+val LightAiBubble = Color(0xFFF1F5F9)
+val LightOnAiBubble = Color(0xFF0F172A)
+
+// Dark Theme — Deep charcoal & luminous cyan/blue accents
+val DarkBackground = Color(0xFF0B1120)
+val DarkSurface = Color(0xFF111827)
+val DarkSurfaceVariant = Color(0xFF1E293B)
+val DarkPrimary = Color(0xFF38BDF8)
+val DarkOnPrimary = Color(0xFF041E2F)
+val DarkPrimaryContainer = Color(0xFF0C4A6E)
+val DarkOnPrimaryContainer = Color(0xFFE0F2FE)
+val DarkSecondary = Color(0xFF2DD4BF)
+val DarkOnSecondary = Color(0xFF042F2E)
+val DarkSecondaryContainer = Color(0xFF115E59)
+val DarkOnSecondaryContainer = Color(0xFFCCFBF1)
+val DarkTextPrimary = Color(0xFFF8FAFC)
+val DarkTextSecondary = Color(0xFF94A3B8)
+val DarkOutline = Color(0xFF334155)
+val DarkUserBubble = Color(0xFF1E40AF)
+val DarkOnUserBubble = Color(0xFFF8FAFC)
+val DarkAiBubble = Color(0xFF1E293B)
+val DarkOnAiBubble = Color(0xFFF1F5F9)
+
+val StatusSuccess = Color(0xFF16A34A)
+val StatusWarning = Color(0xFFD97706)
+val StatusError = Color(0xFFDC2626)

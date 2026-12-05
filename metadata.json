@@ -1,0 +1,6 @@
+{
+  "name": "S AI Assistant",
+  "description": "Personal AI Super Assistant with multilingual chat (Urdu, Hindi, English), voice assistant, AI image studio, video generator/editor, AI app builder, smart phone assistant, and productivity AI tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
